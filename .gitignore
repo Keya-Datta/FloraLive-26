@@ -175,3 +175,21 @@ cython_debug/
 
 # Generated capture data
 data/sessions/
+
+ # Stable Diffusion model weights
+data/ckpt/
+*.tar
+
+# Session data (large binary files)
+data/sessions/**/*.npz
+
+# Screenshots (documentation, not code)
+screenshots/
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# Conda
+flora-env/
