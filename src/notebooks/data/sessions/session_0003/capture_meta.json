@@ -1,0 +1,20 @@
+{
+  "ts": 1769712073.446424,
+  "frame_shape_hw": [
+    1080,
+    1920
+  ],
+  "measures": {
+    "shoulder_width_norm": 0.18284015357494354,
+    "torso_height_norm": 0.5065280795097351,
+    "torso_mode": "shoulders_to_hips",
+    "conf_thr": 0.3
+  },
+  "phenotype": {
+    "stem_length": 1.0,
+    "leaf_quantity": 1.0,
+    "petal_family": 0,
+    "warmth": 0.21280046689438276,
+    "petal_bins": 4
+  }
+}
