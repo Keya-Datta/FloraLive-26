@@ -193,3 +193,7 @@ __pycache__/
 
 # Conda
 flora-env/
+src/notebooks/data/ckpt/clip.pt
+src/notebooks/data/ckpt/decoder.pt
+src/notebooks/data/ckpt/diffusion.pt
+src/notebooks/data/ckpt/encoder.pt
